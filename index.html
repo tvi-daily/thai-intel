@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>泰娱情报看板</title>
+<style>
+:root{--bg:#0f0f0f;--panel:#191919;--line:#2a2a2a;--ink:#f2f0ed;--muted:#85807a;--orange:#ff7a3d;--green:#3ecf8e;--blue:#4aa8ff;--red:#ff5a52;--purple:#a78bfa}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,"PingFang SC",sans-serif;padding:26px 20px 60px}
+.wrap{max-width:960px;margin:0 auto}
+header{display:flex;align-items:center;gap:10px;margin-bottom:20px;flex-wrap:wrap}
+.logo{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--orange),#ffb37a);display:flex;align-items:center;justify-content:center;font-weight:800;color:#111;font-size:14px}
+h1{font-size:18px;font-weight:600}
+.sub{color:var(--muted);font-size:11.5px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:16px 18px;margin-bottom:12px}
+.card.hot{border-color:#4a2a1a}
+h2{font-size:12px;font-weight:600;margin-bottom:11px;display:flex;align-items:center;gap:7px}
+h2 .bar{width:3px;height:12px;border-radius:2px;background:var(--orange)}
+.card.green h2 .bar{background:var(--green)} .card.blue h2 .bar{background:var(--blue)} .card.grey h2 .bar{background:var(--muted)}
+.row{display:flex;align-items:flex-start;gap:9px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}
+.row:last-child{border-bottom:none}
+.dot{width:5px;height:5px;border-radius:50%;flex-shrink:0;margin-top:7px}
+.t{flex:1;min-width:0}
+.t b{font-size:13.5px}
+.t .w{margin-left:7px}
+.t .j{display:block;color:var(--muted);font-size:11.5px;margin-top:3px;line-height:1.5}
+.m{color:var(--muted);font-size:11px;flex-shrink:0;margin-left:10px;font-variant-numeric:tabular-nums}
+.empty{color:var(--muted);font-size:12px;padding:8px 0}
+.foot{color:#4a4744;font-size:10px;text-align:center;margin-top:22px}
+
+/* 手机端：一条情报拆成三行，别挤 */
+@media (max-width: 640px){
+  body{padding:18px 12px 40px}
+  .row{display:block;padding:13px 0}
+  .dot{display:none}
+  .t{display:block}
+  .t b{display:block;font-size:14px;line-height:1.45}
+  .t .w{display:block;margin:4px 0 0;font-size:13px;line-height:1.55;color:#ddd8d2}
+  .t .j{display:block;margin-top:7px;padding:8px 10px;background:rgba(255,255,255,.03);border-left:2px solid var(--line);border-radius:0 4px 4px 0;font-size:11.5px;line-height:1.6}
+  .m{display:block;margin:7px 0 0;font-size:11.5px;color:var(--orange);font-weight:500}
+  h2{font-size:11.5px}
+  .card{padding:14px 14px}
+}
+</style></head><body><div class="wrap">
+<header><div class="logo">泰</div><h1>泰娱情报看板</h1><span class="sub">更新于 2026-12-04 15:10</span></header>
+
+<div class="card hot"><h2><span class="bar"></span>今天要看</h2><div class="row"><span class="dot" style="background:var(--red)"></span><span class="t"><b>鸡丝（Gemini × Fourth / 土豆和丝丝，GMM 系）</b><span class="w">《暹罗之恋》音乐剧官方周边持票人提前购，advancepurchase 站</span><span class="j">可做：需持 12/09 首场票才能买 → 找有票的泰妃代买；买到就能开团，先收钱</span></span><span class="m">今天 10:00–13:00，只开 3 小时</span></div><div class="row"><span class="dot" style="background:var(--red)"></span><span class="t"><b>阿欧 &amp; 赛夫（AuAu &amp; Save，DMD 系）</b><span class="w">《Mr. Fanboy》收官演唱会 THE WRAP UP CONCERT</span><span class="j">重点跟：DMD 系能拿货；票未开卖，正是提前开团窗口；让泰妃盯现场+官网</span></span><span class="m">2027-01-23（周六），细节未公布</span></div><div class="row"><span class="dot" style="background:var(--red)"></span><span class="t"><b>威鲨（William × Est / 威廉和小鲨鱼）</b><span class="w">演唱会 REIGN TOGETHER 三场，明晚开场</span><span class="j">可做：现场周边要注册、名额满得快 → 让泰妃用她的名额买；或等商城放货，两种都值得跟</span></span><span class="m">12/05–12/07 每晚 18:00</span></div></div>
+
+<div class="card green"><h2><span class="bar"></span>新商务 / 代言</h2><div class="row"><span class="dot" style="background:var(--green)"></span><span class="t"><b>Rojukiss（泰本土护肤）</b><span class="w">新品 Ectoin B5 保湿面霜（品牌新品，不是新代言）</span><span class="j">观察：Rojukiss 常找泰星站台，新品可能是代言前置；先盯有没有明星官宣</span></span><span class="m">12/03 发帖</span></div></div>
+
+<div class="card blue"><h2><span class="bar"></span>在播</h2><div class="row"><span class="dot" style="background:var(--blue)"></span><span class="t"><b>Lovers &amp; Gangsters（GMMTV，16 集）</b><span class="w">第 6 集</span></span><span class="m">12/04（周五）今晚</span></div><div class="row"><span class="dot" style="background:var(--blue)"></span><span class="t"><b>Fool in Love（iQIYI／Tailai，20 集）</b><span class="w">第 19 集</span></span><span class="m">12/06（周日）</span></div></div>
+
+<div class="card grey"><h2><span class="bar"></span>其他动静</h2><div class="row"><span class="dot" style="background:var(--muted)"></span><span class="t"><b>DEXX（DMD 男团）× LABX 诊所</b><span class="w">买 ฿999 起输液套餐，得随机卡+抽 30 名近距离 LIVE 合影签名</span><span class="j">不做：体验型+要到诊所输液，商品不能转卖；第 3 例确认「买货抽见面」模式——先看商品能不能卖，不能卖直接跳过</span></span><span class="m">12/04 发帖，活动期未写明</span></div><div class="row"><span class="dot" style="background:var(--muted)"></span><span class="t"><b>4U2 × EST（艾斯特/小鲨鱼）限量礼盒</b><span class="w">15 色唇釉礼盒，限量 2,500 套</span><span class="j">不做（已断货）：等补货或走二级市场；上了品的话别对客户承诺能拿到</span></span><span class="m">12/03 13:03 官方宣布售罄</span></div><div class="row"><span class="dot" style="background:var(--muted)"></span><span class="t"><b>DMD CHARITY 2026（RE:PLAY）</b><span class="w">官方周边要放线上，含随机卡 ฿390（9 张/套、90 款池）、日历 ฿790、立牌 ฿390</span><span class="j">本月最对口：DMD 系、卡包品类、价格带 ฿290–790；DMD LINE SHOP 🔴 高风险，按预售对待、发货实测约 5–6 周</span></span><span class="m">官方说「即将」，仍无具体开卖日</span></div><div class="row"><span class="dot" style="background:var(--muted)"></span><span class="t"><b>苏苏（Perth Tanapon／泡塔的 Perth，GMMTV）</b><span class="w">写真集 SORRY NOT SORRY PHOTO SET，฿550</span><span class="j">可跟：GMM 系能拿货、价格低；先确认页数和有没有附卡再定进多少</span></span><span class="m">预售剩 3 天</span></div><div class="row"><span class="dot" style="background:var(--muted)"></span><span class="t"><b>吉米海（Jimmy × Sea）</b><span class="w">I Will Always Save You 首映 + 见面会</span><span class="j">值得做：GMM 系、票档 890–2,500 铢；现场周边与特典待官宣</span></span><span class="m">12/19 19:30（12/12 10:00 线上开卖）</span></div><div class="row"><span class="dot" style="background:var(--muted)"></span><span class="t"><b>噗帕（PoohPavel）</b><span class="w">粉丝会 TELL ME, LOVER</span><span class="j">拿货存疑：属 CHANGE2561（非 DMD/GMM）；要先查 CHANGE2561 Shop 能不能买</span></span><span class="m">12/20 17:00</span></div><div class="row"><span class="dot" style="background:var(--muted)"></span><span class="t"><b>LYKN（GMM 旗下男团）</b><span class="w">REFLECTION 演唱会 DVD BOXSET 预售</span><span class="j">可跟：GMM 系能拿货，看预售量再定进多少</span></span><span class="m">剩 3 天</span></div><div class="row"><span class="dot" style="background:var(--muted)"></span><span class="t"><b>陈艺迪 &amp; 邓宇博（TeeTeePor，DMD 系）</b><span class="w">Dazzle Me 首对代言官宣后的落地动作：TikTok 专属直播 GRIP EVERY MOMENT</span><span class="j">盯直播礼盒：品牌官宣后第 10 天就办直播，节奏快；直播常出专属礼盒/赠品，开播前一两天看商品帖</span></span><span class="m">12/11（周五）20:30</span></div></div>
+
+<div class="foot">阿文团队 · 内部情报 · 每 4 小时自动更新</div>
+</div></body></html>
